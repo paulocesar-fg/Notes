@@ -18,6 +18,8 @@ quaisquer que sejam $x$ e $p$ em $I$, com $x \neq p$ .
 Seja $f$ uma função que admite derivada até a 2ª ordem(Leia [[Função derivada e derivadas de ordem superior | aqui]] ) no intervalo $I$ .
 a) Se $f''(x) >0$ em $x \in I$, então $f$ terá concavidade para cima em $I$.
 b) Se $f''(x) <0$ em $x \in I$, então $f$ terá concavidade para baixo em $I$
+c) Se $f''(x) = 0$ em $x \in I$, estude o sinal para verificar se realmente é um ponto de inflexão.
+PS: para encontrar pontos de inflexão, não basta resolver \(f''(x)=0\). É necessário verificar se a segunda derivada realmente muda de sinal nesses pontos.
 
 #### Exemplo 1.
 Seja $f(x) = e^{-\frac{x²}{2}}$. Estude $f$ com relação à concavidade e determine os pontos de inflexão.
